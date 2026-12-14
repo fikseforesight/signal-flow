@@ -1,12 +1,12 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "feed": "candidates",
- "raw": 244,
- "unseen": 81,
- "sent": 81,
+ "raw": 128,
+ "unseen": 80,
+ "sent": 80,
  "ai": "failed",
- "error": "All 3 AI batches failed. Last error: Anthropic API 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChxyvAGP4M1wCatAJk44Z\"}",
+ "error": "All 2 AI batches failed. Last error: Anthropic API 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChzqaFxD112BVqAYjZ52j\"}",
  "critique": null,
  "candidates": 50,
- "failedBatches": 3
+ "failedBatches": 2
 }
